@@ -1,0 +1,4 @@
+interface:
+  display_name: "RAW 风光延时后期"
+  short_description: "从 RAW 序列去闪、分区调色和精剪，到独立 SDR 与 HDR 输出及逐帧质检"
+  default_prompt: "用 $raw-timelapse 处理当前文件夹的 RAW 风光延时，先检查素材并给我关键帧调色预览。"
